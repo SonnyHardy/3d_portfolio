@@ -21,7 +21,8 @@
     "react-router-dom": "^7.9.3",
     "react-tilt": "^1.0.2",
     "react-vertical-timeline-component": "^3.5.3",
-    "tailwindcss": "^4.1.13"
+    "tailwindcss": "^4.1.13",
+    "three": "^0.180.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
